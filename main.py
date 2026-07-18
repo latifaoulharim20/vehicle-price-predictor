@@ -101,8 +101,7 @@ try:
 
     # Barre laterale pour afficher le statut final du projet
     st.sidebar.header("Parametres de l'application")
-    st.sidebar.info("Statut du projet : Semaine 3 - Application Finale Prete")
-
+    st.sidebar.info("Statut du projet : Semaine 4 -optimisation et cloture")
 except FileNotFoundError:
     st.error("Erreur : Le fichier 'car data.csv' est introuvable. Veuillez verifier son emplacement.")
 except Exception as e:
